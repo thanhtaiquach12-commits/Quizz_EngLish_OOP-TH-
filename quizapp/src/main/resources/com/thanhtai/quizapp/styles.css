@@ -1,0 +1,22 @@
+.container{
+    -fx-background-color: lightblue;
+    -fx-alignment:CENTER;
+    -fx-spacing: 10;
+}
+
+.subject{
+    -fx-font-size: 40;
+    -fx-font-weight: blod;
+    -fx-fill: red;
+    -fx-stroke-width: 3;
+    -fx-stroke: gold;
+}
+
+.Button{
+    -fx-background-color: darkblue;
+    -fx-text-fill: greenyellow;
+    -fx-pref-width: 200;
+    -fx-padding: 10;
+    -fx-font-size: 16;
+}
+
